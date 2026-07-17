@@ -12,6 +12,7 @@ return {
         })
 
         vim.keymap.set("i", "<C-o>", vim.lsp.buf.format, {})
+        vim.g.zig_fmt_autosave = 0
 
     end
 }
